@@ -23,13 +23,20 @@ app.use(express.urlencoded({ extended: true }));
 connectDB();
 
 // Health check route
-app.get('/api/health', (req, res) => {
+/*app.get('/api/health', (req, res) => {
   res.status(200).json({
     success: true,
     message: 'API is running',
     timestamp: new Date(),
     uptime: process.uptime(),
     environment: process.env.NODE_ENV || 'development',
+  });
+});*/
+
+app.get('/nirupam-test', (req, res) => {
+  res.json({
+    success: true,
+    message: 'NIRUPAM TEST ROUTE',
   });
 });
 
